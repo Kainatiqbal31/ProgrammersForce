@@ -1,0 +1,9 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.ProgrammersForce" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:statusBarColor" >@color/white</item>
+        <item name="android:windowIsTranslucent">false</item>
+    </style>
+
+    <style name="Theme.ProgrammersForce" parent="Base.Theme.ProgrammersForce" />
+</resources>
